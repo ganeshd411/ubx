@@ -1,0 +1,339 @@
+<nav class="navbar navbar-expand-lg navbar-dark"
+     [class.back_tran]="isScrolled">
+
+  <div class="container-fluid"
+       [ngClass]="{'cc_page_aligment_dark': isDarkRoute, 'cc_page_aligment': !isDarkRoute}">
+
+    <!-- ============================= -->
+    <!-- MOBILE TOGGLE (LEFT MENU) -->
+    <!-- ============================= -->
+
+    <a class="navbar-brand" routerLink="" style="margin-top: 5px;">
+      <img [src]="logoSrc" height="45">
+    </a>
+    <button class="navbar-toggler d-lg-none me-2"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu">
+     <span class="navbar-toggler-icon"
+      [ngClass]="{
+        'navbar-toggler-icon-black': isDarkRoute,
+        'navbar-toggler-icon-white': !isDarkRoute
+      }">
+</span>
+    </button>
+
+    <!-- ============================= -->
+    <!-- LOGO -->
+    <!-- ============================= -->
+    
+
+    <!-- ============================= -->
+    <!-- DESKTOP MENU -->
+    <!-- ============================= -->
+    <div class="collapse navbar-collapse d-none d-lg-flex">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-5">
+
+        <!-- ============================= -->
+        <!-- CLOUD SUITE MEGA MENU -->
+        <!-- ============================= -->
+        <li class="nav-item dropdown mega-dropdown">
+          <a class="dropdown-toggle"
+             href="#"
+             role="button"
+             data-bs-toggle="dropdown"
+             [ngClass]="{'nav-link-1': isDarkRoute, 'nav-link': !isDarkRoute}">
+            Cloud Suite
+          </a>
+
+          <div class="dropdown-menu mega-menu shadow-lg">
+
+            <div class="mega-section">
+              <small class="mega-title" style="margin-top: 17px;">CLOUD INFRASTRUCTURE</small>
+
+              <a class="mega-item" routerLink="/private">
+                <i class="fa fa-arrow-right me-2 mt-1 arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">FlaskStack Cloud</strong>
+                  <p>Scalable private cloud for mission-critical workloads</p>
+                </div>
+              </a>
+
+              <a class="mega-item" routerLink="/next-generation">
+                <i class="fa fa-arrow-right me-2 mt-1 arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">Object Storage S3</strong>
+                  <p>Secure, S3-compatible object storage at scale</p>
+                </div>
+              </a>
+            </div>
+
+            <hr>
+
+            <div class="mega-section">
+              <small class="mega-title">RESILIENCE & RECOVERY</small>
+
+              <a class="mega-item" routerLink="/continous">
+                <i class="fa fa-arrow-right me-2 mt-1 arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">Business Continuity</strong>
+                  <p>Ensure uptime and rapid failover</p>
+                </div>
+              </a>
+
+              <a class="mega-item" routerLink="/all-in-one">
+                <i class="fa fa-arrow-right me-2 mt-1 arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">Recovery POD</strong>
+                  <p>Isolated recovery environments</p>
+                </div>
+              </a>
+            </div>
+
+            <hr>
+
+            <div class="mega-section">
+              <small class="mega-title">END-USER COMPUTING</small>
+
+              <a class="mega-item" routerLink="/secure-virtual">
+                <i class="fa fa-arrow-right me-2 mt-1 arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">VDI</strong>
+                  <p>Secure virtual desktops</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
+        </li>
+
+
+        <!-- SERVICES -->
+        <li class="nav-item dropdown mega-dropdown">
+          <a class="dropdown-toggle"
+             href="#"
+             role="button"
+             data-bs-toggle="dropdown"
+             [ngClass]="{'nav-link-1': isDarkRoute, 'nav-link': !isDarkRoute}">
+            Services
+          </a>
+
+          <div class="dropdown-menu mega-menu shadow-lg">
+            
+            <div class="mega-section">
+                 <small class="mega-title" style="margin-top: 17px;">Services</small>
+              <a class="mega-item" routerLink="/offerings">
+                <i class="fa fa-arrow-right arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">Cloud & Infrastructure Transformation as a Service</strong>
+                  <p>Seamlessly modernize and migrate your infrastructure with zero disruption and enterprise-grade security.</p>
+                </div>
+              </a>
+
+              <a class="mega-item" routerLink="/cr-service">
+                <i class="fa fa-arrow-right arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">VeeaM Deployment as Service</strong>
+                  <p>Seamlessly modernize and migrate your infrastructure with zero disruption and enterprise-grade security.</p>
+                </div>
+              </a>
+
+              <a class="mega-item" routerLink="/ubx-landing">
+                <i class="fa fa-arrow-right arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">UBXCloud Deployment Services</strong>
+                  <p>Comprehensive deployment solutions with Veeam integration for enterprise-grade backup and recovery.</p>
+                </div>
+              </a>
+
+              <a class="mega-item" routerLink="/cyber-security">
+                <i class="fa fa-arrow-right arrow-icon"></i>
+                <div>
+                  <strong class="cc_nav">Cyber Remediation as a Service</strong>
+                  <p>Design and implement resilient backup and recovery solutions for complete business continuity.</p>
+                </div>
+              </a>
+            </div>
+
+          </div>
+        </li>
+
+        <li class="nav-item">
+          <a [ngClass]="{'nav-link-1': isDarkRoute, 'nav-link': !isDarkRoute}">
+            Resources
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a [ngClass]="{'nav-link-1': isDarkRoute, 'nav-link': !isDarkRoute}">
+            About Us
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a [ngClass]="{'nav-link-1': isDarkRoute, 'nav-link': !isDarkRoute}">
+            Contact Us
+          </a>
+        </li>
+
+      </ul>
+
+      <button class="btn btn-sm btn_reqest_demo">
+        Request Demo <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+      <!-- <button class="btn btn-sm btn_reqest_demo" (click)="openPopupComponent()">
+        Request Demo <i class="fa fa-arrow-right ms-1"></i>
+      </button> -->
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- ========================================== -->
+<!-- MOBILE LEFT OFFCANVAS MENU -->
+<!-- ========================================== -->
+
+<div class="offcanvas offcanvas-start mobile-menu"
+     tabindex="-1"
+     id="mobileMenu">
+
+  <div class="offcanvas-header">
+    <img [src]="logoSrcDarklogo" height="45">
+    <button type="button" class="btn-close"
+            data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body p-0">
+
+    <!-- ========================= -->
+    <!-- MAIN MENU -->
+    <!-- ========================= -->
+    <div *ngIf="mobileView === 'main'" class="mobile-screen">
+
+      <div class="mobile-menu-item" (click)="openCloud()">
+        Cloud Suite <i class="fa fa-chevron-right"></i>
+      </div>
+
+      <div class="mobile-menu-item" (click)="openServices()">
+        Services <i class="fa fa-chevron-right"></i>
+      </div>
+
+      <div class="mobile-menu-item">Resources</div>
+      <div class="mobile-menu-item">About Us</div>
+      <div class="mobile-menu-item">Contact Us</div>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- CLOUD SUITE -->
+    <!-- ========================= -->
+    <div *ngIf="mobileView === 'cloud'" class="mobile-screen">
+
+      <div class="mobile-header">
+        <i class="fa fa-chevron-left" (click)="goBack()"></i>
+        Cloud Suite
+      </div>
+
+      <div class="mobile-subtitle">Cloud Infrastructure</div>
+
+      <a routerLink="/private" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>FlaskStack Cloud</strong>
+          <p class="mobile-sub">Scalable private cloud for mission-critical workloads</p>
+        </div>
+      </a>
+
+      <a routerLink="/next-generation" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>Object Storage S3</strong>
+          <p class="mobile-sub">Secure, S3-compatible object storage at scale</p>
+        </div>
+      </a>
+
+      <hr>
+
+      <div class="mobile-subtitle">Resilience & Recovery</div>
+
+      <a routerLink="/continous" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>Business Continuity</strong>
+          <p class="mobile-sub">Ensure uptime and rapid failover during outages</p>
+        </div>
+      </a>
+
+      <a routerLink="/all-in-one" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>Recovery POD</strong>
+          <p class="mobile-sub">Isolated recovery environments for disaster scenarios</p>
+        </div>
+      </a>
+
+      <hr>
+
+      <div class="mobile-subtitle">End-User Computing</div>
+
+      <a routerLink="/secure-virtual" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>VDI</strong>
+          <p class="mobile-sub">Secure virtual desktops for remote teams</p>
+        </div>
+      </a>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- SERVICES -->
+    <!-- ========================= -->
+    <div *ngIf="mobileView === 'services'" class="mobile-screen">
+
+      <div class="mobile-header">
+        <i class="fa fa-chevron-left" (click)="goBack()"></i>
+        Services
+      </div>
+
+      <!-- <a routerLink="/offerings" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>Cloud & Infrastructure Transformation</strong>
+          <p class="mobile-sub">
+          Seamlessly modernize and migrate your infrastructure with zero disruption and enterprise-grade security.
+          </p>
+        </div>
+      </a> -->
+
+      <a routerLink="/cr-service" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>VeeaM Deployment as a Service</strong>
+          <p class="mobile-sub">
+           Seamlessly modernize and migrate your infrastructure with zero disruption and enterprise-grade security.
+          </p>
+        </div>
+      </a>
+
+      <a routerLink="/ubx-landing" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>UBXCloud Deployment Services</strong>
+          <p class="mobile-sub">
+          Comprehensive deployment solutions with Veeam integration for enterprise-grade backup and recovery.
+          </p>
+        </div>
+      </a>
+
+      <!-- <a routerLink="/cyber-security" class="mobile-link" data-bs-dismiss="offcanvas">
+        <div>
+          <strong>Cyber Remediation as a Service</strong>
+          <p class="mobile-sub">
+          Design and implement resilient backup and recovery solutions for complete business continuity.
+          </p>
+        </div>
+      </a> -->
+
+    </div>
+
+  </div>
+</div>
+
+<app-modalcomponet *ngIf="showModalComponent"  (closed)="showModalComponent = false"></app-modalcomponet>

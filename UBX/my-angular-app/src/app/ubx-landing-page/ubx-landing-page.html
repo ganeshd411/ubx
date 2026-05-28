@@ -1,0 +1,430 @@
+<!-- Hero Section -->
+<div class="container-fluid my-5 cc_top">
+  <div class="service-banner position-relative overflow-hidden">
+
+    <!-- Image -->
+    <img
+      src="/assets/images/service_3.jpg"
+      class="img-fluid w-100 service-banner-img"
+      alt="Services"
+    />
+
+    <!-- Overlay -->
+    <div class="service-banner-overlay"></div>
+
+    <!-- Center Text -->
+    <div class="service-banner-text text-center text-white">
+      <h2 class="mb-2">Services</h2>
+      <p class="mb-0">
+        Home <span class="opacity-75"> ›› Deployment as a Servic</span>
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class='container'>
+<div class="stats-section">
+  <div class="stat-card purple">
+    <h2>5000+</h2>
+    <p>Veeam<br>Deployments</p>
+  </div>
+
+  <div class="stat-card green">
+    <h2>99.9%</h2>
+    <p>Deployment<br>Success Rate</p>
+  </div>
+
+  <div class="stat-card cream">
+    <h2>&lt;30</h2>
+    <p>Average<br>Deployment Time</p>
+  </div>
+
+  <div class="stat-card blue">
+    <h2>100%</h2>
+    <p>Customer<br>Satisfaction</p>
+  </div>
+</div>
+
+
+
+<div class="container pt-3 pb-3">
+  <div class="row">
+
+    <!-- LEFT: Title -->
+    <div class="col-12 col-md-5">
+      <h6 class="fw-bold text-uppercase mb-3 mb-md-0 cc_fnt_sive">
+        {{ overview.title }}
+      </h6>
+    </div>
+
+    <!-- RIGHT: Description -->
+    <div class="col-12 col-md-7">
+      <p class="text-secondary lh-lg mb-0 cc_fnt_18">
+        {{ overview.description }}
+      </p>
+      
+      
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="timeline-wrapper">
+
+  <div class="timeline-line"></div>
+
+  <div class="timeline-item">
+    <div class="year-box">2008</div>
+    <h4>Started Veeam Journey</h4>
+    <p>First Veeam Deployments<br>In America</p>
+  </div>
+
+  <div class="timeline-item">
+    <div class="year-box">2012</div>
+    <h4>Veeam Partner Status</h4>
+    <p>Became Authorised<br>Veeam Partner</p>
+  </div>
+
+  <div class="timeline-item">
+    <div class="year-box">2018</div>
+    <h4>VCSP Program</h4>
+    <p>Joined Veeam Cloud<br>Service Provider Program</p>
+  </div>
+
+  <div class="timeline-item">
+    <div class="year-box">2024</div>
+    <h4>Platinum Partner</h4>
+    <p>Achieved Platinum<br>Status In India</p>
+  </div>
+
+  <div class="timeline-item">
+    <div class="year-box">2025</div>
+    <h4>V100 Member</h4>
+    <p>Best Innovative<br>Partner Award</p>
+  </div>
+
+</div>
+</div>
+
+
+<div class="container-fluid py-5 business-bg">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold mb-2">{{ heading }}</h2>
+      <p class="fw-semibold opacity-75 cc_test">
+        {{ subHeading }}
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4" *ngFor="let card of cards">
+        <div class="card h-100 bg-white border-0 rounded-5 shadow">
+          
+          <!-- Image wrapper (white bg) -->
+          <div class="p-3">
+            <img
+              [src]="card.image"
+              class="img-fluid rounded-5 w-100"
+              alt=""
+            />
+          </div>
+
+          <div class="card-body pt-2 pl-3">
+            <h6 class="fw-bold text-dark mb-2">
+              {{ card.title }}
+            </h6>
+            <p class="text-muted small mb-0">
+              {{ card.desc }}
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<section class="why-ubx-section py-5">
+  <div class="container">
+    <h2 class="text-center fw-semibold mb-5">Workloads & Platforms We Protect</h2>
+    <p class='cc_test'>UBX delivers unified backup governance across infrastructure, cloud, SaaS, and application environments — ensuring protection consistency regardless of where workloads operate.</p>
+    <div class="row g-4"> 
+      <div
+        class="col-lg-4 col-md-6"
+        *ngFor="let feature of features"
+      >
+        <div class="card h-100 ubx-card rounded-5">
+          <div class="card-body" style="margin: 27px 8px;">
+
+            <div class="d-flex align-items-center gap-4">
+            <div class="mb-3">
+          <img  src="assets/images/Icon_placeholder.svg" alt="icon" style="height: 62px;">
+            </div>
+
+           
+            </div>
+             <h5 class="card-title fw-semibold">
+              {{ feature.title }}
+            </h5>
+            <p class="card-text text-muted">
+              {{ feature.description }}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="resilience-section">
+  <div class="overlay"></div>
+
+  <div class="container content">
+    <h2 class="title">Resilience by Design</h2>
+
+    <p class="subtitle">
+      Translating business continuity needs into recovery-ready backup architecture
+    </p>
+
+    <p class="desc">
+      Effective recovery depends on aligning technical design decisions with real
+      business priorities. UBX develops backup architectures based on operational
+      risk, compliance expectations, and recovery objectives to ensure predictable
+      restoration performance
+    </p>
+
+    <div class="steps-wrapper">
+      <div class="step-card" *ngFor="let step of stepsget">
+        <div class="number-box">
+          {{ step.number }}
+        </div>
+
+      <div class="step-text" [innerHTML]="step.title"></div>
+      </div>
+    </div>
+
+    <h3 class="bottom-title">Our Architectural Approach</h3>
+    
+       <div class="row g-4 justify-content-center mt-4">
+      <div class="col-12 col-md-6 col-lg-4" *ngFor="let card of cardsget">
+        <div class="card h-100 bg-white border-0 rounded-5 shadow">
+          
+          <!-- Image wrapper (white bg) -->
+          <div class="p-3">
+            <img
+              [src]="card.image"
+              class="img-fluid rounded-5 w-100"
+              alt=""
+            />
+          </div>
+
+          <div class="card-body text-start cc_padding">
+            <h6 class="fw-bold text-dark mb-2">
+              {{ card.title }}
+            </h6>
+            <p class="text-muted small mb-0">
+              {{ card.desc }}
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+
+<section class="implementation-section">
+
+  <div class="overlay-1"></div>
+
+  <div class="container position-relative z-2">
+
+    <!-- Heading -->
+    <div class="text-center heading-area">
+      <h2 class="main-title">
+        From architecture to validated recovery capability
+      </h2>
+
+      <p class="main-desc">
+        UBX executes deployment through a structured implementation approach focused on
+        stability, security, and performance assurance — ensuring backup platforms are
+        ready to support real recovery scenarios from day one.
+      </p>
+    </div>
+
+    <!-- Steps -->
+    <div class="steps-grid">
+
+      <div class="step-item" *ngFor="let step of stepsnew">
+        <div class="step-number">
+          {{ step.number }}
+        </div>
+
+        <div class="step-content">
+          <h6>{{ step.title }}</h6>
+          <p>{{ step.desc }}</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Heading -->
+    <h3 class="focus-title">
+      Implementation Focus
+    </h3>
+
+    <!-- Cards -->
+    <div class="row g-4 justify-content-center">
+
+      <div
+        class="col-12 col-sm-6 col-lg-3"
+        *ngFor="let card of cardsnew"
+      >
+        <div class="focus-card h-100">
+
+          <img
+            [src]="card.image"
+            class="focus-image"
+            alt=""
+          >
+
+          <div class="focus-body">
+            <h6>{{ card.title }}</h6>
+            <p>{{ card.desc }}</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<div class="resilience-section-1">
+  <div class="overlay-3"></div>
+
+  <div class="container content">
+    <h2 class="title">Recovery Readiness</h2>
+
+   
+
+    <p class="desc">
+     Backup platforms deliver value only when restoration workflows are proven. UBX incorporates structured validation exercises to confirm that critical systems can be recovered reliably and within defined recovery objectives.
+    </p>
+
+    <div class="steps-wrapper">
+  <div class="step-card" *ngFor="let step of recoverySteps">
+    <div class="number-box">
+      {{ step.number }}
+    </div>
+
+    <div class="step-text" [innerHTML]="step.title"></div>
+  </div>
+</div>
+
+    <h3 class="bottom-title">Our Architectural Approach</h3>
+    
+      <div class="row g-4 justify-content-center mt-4">
+  <div
+    class="col-12 col-md-6 col-lg-3"
+    *ngFor="let card of validationCards"
+  >
+    <div class="card h-100 bg-white border-0 rounded-5 shadow">
+
+      <div class="p-3">
+        <img
+          [src]="card.image"
+          class="img-fluid rounded-5 w-100"
+          alt=""
+        />
+      </div>
+
+      <div class="card-body text-start cc_padding">
+        <h6 class="fw-bold text-dark mb-2">
+          {{ card.title }}
+        </h6>
+
+        <p class="text-muted small mb-0">
+          {{ card.desc }}
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+
+<div class="resilience-section-3">
+  <div class="overlay-3"></div>
+
+  <div class="container content">
+    <h2 class="title">Operations & Continuity</h2>
+
+   
+
+    <p class="desc">
+   Backup infrastructure requires continuous monitoring, optimization, and governance to remain effective as workloads grow and risks change. UBX extends deployment initiatives into operational support models that maintain platform performance and recovery readiness over time. </p>
+
+ <div class="steps-wrapper-1">
+  <div class="step-card-1" *ngFor="let step of operationsSteps">
+    <div class="number-box">
+      {{ step.number }}
+    </div>
+
+    <div class="step-text" [innerHTML]="step.title"></div>
+  </div>
+</div>
+
+    <h3 class="bottom-title">Our Architectural Approach</h3>
+    
+    <div class="row g-4 justify-content-center mt-4">
+  <div
+    class="col-12 col-md-6 col-lg-6"
+    *ngFor="let card of operationalFocusCards"
+  >
+    <div class="card h-100 bg-white border-0 rounded-5 shadow">
+
+      <div class="p-3">
+        <img
+          [src]="card.image"
+          class="img-fluid rounded-5 w-100"
+          alt=""
+        />
+      </div>
+
+      <div class="card-body text-start cc_padding">
+        <h6 class="fw-bold text-dark mb-2">
+          {{ card.title }}
+        </h6>
+
+        <p class="text-muted small mb-0">
+          {{ card.desc }}
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+  </div>
+</div>

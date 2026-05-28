@@ -1,0 +1,581 @@
+/* You can add global styles to this file, and also import other style files */
+
+body {
+    font-family: 'Open Sans', sans-serif; /* override Bootstrap variable */
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.btn_view_more {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.3s ease;
+ 
+}
+
+/* Sliding background */
+.btn_view_more::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #0d6efd;
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+  z-index: -1;
+}
+
+/* Hover */
+.btn_view_more:hover {
+  color: #ffffff !important;
+}
+
+.btn_view_more:hover::before {
+  transform: translateX(0);
+}
+
+
+/* This targets any element with your directive attribute */
+[PageHeadingsDirective] {
+  /* 1. Make the actual text transparent so the background shows through */
+  color: transparent !important;
+  
+  /* 2. Clip the background to the shape of the letters */
+  background-clip: text;
+  -webkit-background-clip: text; /* Required for Chrome/Safari/Edge */
+  
+  /* 3. Define the Left-to-Right Gradient */
+  /* We use the --progress variable updated by your Angular directive */
+  background-image: linear-gradient(
+    to right, 
+    #000000 0%,               /* Start with Black */
+    #000000 var(--progress),   /* Black stays until the progress point */
+    #d1d1d1 var(--progress),   /* Gray starts exactly at the progress point */
+    #d1d1d1 100%               /* Gray until the end */
+  );
+
+  /* 4. Display settings to ensure the gradient maps correctly */
+  background-repeat: no-repeat;
+  display: inline-block; 
+  width: 100%;
+  
+  /* 5. Optional: Smooth out the "jitter" during fast scrolling */
+  transition: background-position 0.1s linear;
+  will-change: background-image;
+}
+.spacer {
+  height: 80vh; /* Adds scrolling space */
+}
+
+ .layer-item {
+  position: relative;
+  height: 120px;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+
+  /* Tilt the entire card slightly */
+ 
+}
+
+/* Undo the tilt for text so it stays straight */
+.layer-item .layer-overlay {
+  z-index: 2;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 15px 125px;
+}
+
+/* Overlay dark background */
+.layer-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+  transition: all 0.3s ease;
+
+}
+
+.layer-item:hover::before {
+  background: rgba(0, 0, 0, 0.7);
+}
+.btn-outline-light_know{
+  background-color: #001734be;
+}
+button {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+/* Hover fill */
+
+.btn-outline-light_know {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  border-color: #fff;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+/* Blue overlay */
+.btn-outline-light_know::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  background-color: #0d6efd; /* Bootstrap primary blue */
+  z-index: -1;
+  transition: width 1.5s ease;
+}
+
+/* Hover effect */
+.btn-outline-light_know:hover::before {
+  width: 100%;
+}
+
+.btn-outline-light_know:hover {
+  color: #fff;
+  border-color: #0d6efd;
+}
+
+
+
+/* responsive css */
+
+
+/* css resposn */
+
+@media (max-width: 992px) {
+
+  .expand-container {
+    height: auto;
+  }
+
+  .expand-card {
+    min-height: 300px;
+  }
+
+  .expand-card:hover {
+    flex: 1;
+  }
+
+  .css_border_right {
+    border-right: none;
+  }
+  .expand-container .expand-card:hover {
+  width: 100%;
+}
+.expand-container:hover .expand-card {
+  width: 100%;
+}
+}
+
+/* =====================================================
+   📱 MOBILE
+===================================================== */
+@media (max-width: 576px) {
+
+  .expand-container {
+    flex-direction: column;
+  }
+
+  .expand-card {
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+  }
+
+  .overlay {
+    padding: 20px;
+  }
+
+  .desc {
+    font-size: 13px;
+  }
+  .expand-container .expand-card:hover {
+  width: 100%;
+}
+.expand-container:hover .expand-card {
+  width: 100%;
+}
+
+ ul.arch-tabs {
+    display: flex;
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    gap: 10px;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+
+    /* HIDE SCROLLBAR */
+    scrollbar-width: none;      /* Firefox */
+    -ms-overflow-style: none;   /* IE / Edge */
+  }
+
+  /* Chrome / Safari */
+  ul.arch-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* prevent tab shrinking */
+  ul.arch-tabs .nav-item {
+    flex: 0 0 auto;
+  }
+  .custom-card {
+    border-radius: 0px !important;
+  }
+  .cc_cc{
+    padding: 0px;
+    border-radius: 0px !important;
+  }
+}  
+
+/* css res */
+
+@media (min-width: 768px) {
+
+  .product-card {
+    position: relative;
+  }
+
+  .product-img {
+    height: 340px;
+  }
+
+  .card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    width: 100%;
+  }
+}
+
+/* ===== Mobile layout ===== */
+@media (max-width: 767px) {
+
+  .card-content {
+    position: static;
+    background: #000;
+  }
+
+  .product-img {
+    height: 220px;
+  }
+
+}
+
+/* css respo */
+
+@media (max-width: 1279px) {
+
+  .hx-glass {
+    height: 100% !important;
+    }
+}
+
+@media (max-width: 989px) {
+  .estimate-banner {
+    padding: 20px 30px;
+  }
+  .hx-glass {
+    height: 100% !important;
+    }
+}
+
+/* =========================
+   Mobile (768px and below)
+========================= */
+@media (max-width: 767px) {
+
+  .estimate-banner {
+    flex-direction: column;     /* stack items */
+    text-align: center;         /* center text */
+    gap: 15px !important;
+    padding: 20px;
+  }
+
+  /* Buttons wrapper */
+  .estimate-banner .d-flex {
+    flex-direction: column;     /* stack buttons */
+    width: 100%;
+    gap: 12px !important;
+  }
+
+  /* Buttons full width */
+  .estimate-banner .btn {
+    width: 100%;
+  }
+
+  /* Heading size smaller */
+  .estimate-banner h5 {
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   Small mobile (480px)
+========================= */
+@media (max-width: 480px) {
+
+  .estimate-banner {
+    padding: 18px 15px;
+  }
+
+  .estimate-banner h5 {
+    font-size: 16px;
+  }
+
+  .estimate-banner .btn {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+   
+}
+
+
+
+@media (max-width: 992px) {
+
+  .hero {
+    min-height: 480px;
+  }
+
+  .overlay {
+    padding-left: 40px;
+    padding-right: 20px;
+  }
+
+  .overlay h1 {
+    font-size: 32px;
+    margin-top: 80px;
+  }
+
+  .overlay p {
+    font-size: 16px;
+  }
+}
+
+
+/* ========================= */
+/* Mobile (<= 576px) */
+/* ========================= */
+@media (max-width: 576px) {
+
+  .hero {
+    min-height: 420px;
+    text-align: center;
+    justify-content: center;
+  }
+
+    .hero .overlay {
+        padding: 20px !important;
+        max-width: 100%;
+        text-align: left;
+    }
+
+  .overlay h1 {
+    font-size: 24px !important;
+    margin-top: 0 !important;
+  }
+
+  .overlay p {
+    font-size: 14px;
+  }
+
+  .btn-outline-light_know {
+    width: 100%;
+  }
+
+   .hx-glass {
+    height: 100% !important;
+   background: linear-gradient(199deg, rgba(0, 0, 0, 0) 0%, rgba(5, 18, 47, 0.55) 35%, rgb(1 3 10 / 81%) 100%);
+    
+}
+}
+
+@media (max-width: 576px) {
+
+   :host, :root {
+    --fa-font-regular: normal 400 1em / 1 var(--fa-family-classic);
+    overflow-x: hidden !important;
+}
+
+:root {
+    --bs-body-font-family: 'Open Sans', sans-serif;
+    width: 100%;
+} 
+#text-column{
+  margin-top: 18px;
+}
+ .layer-expand {
+    padding: 13px 11px !important;
+    margin-left: 0px !important;
+}
+
+.layer-expand .cc_card {
+    background: #ffffff;
+    min-width: 100% !important;
+    min-height: 137px;
+    position: relative;
+    padding: 24px;
+    color: #000000;
+    border-radius: 22px !important;
+   
+}
+  .estimate-banner-4 {
+ padding: 15px !important;
+}
+
+ .estimate-banner-4 h5{
+  text-align: center !important;
+}
+}
+
+@media (min-width: 992px){
+  .estimate-banner-2 {
+ padding: 22px 160px;
+  }
+  
+}
+
+@media (max-width: 992px) {
+
+  .hx-title {
+    font-size: 28px;
+    
+  }
+
+  
+
+  .hx-wrap {
+    padding: 60px 0;
+     height: auto !important;
+  }
+
+  .hx-item {
+    margin-bottom: 35px;
+  }
+
+  .gx-5 {
+    --bs-gutter-x: 2rem;
+  }
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+@media (max-width: 768px) {
+
+  
+
+  .benefit-body.open {
+  max-height: 550px !important; /* big enough for full content */
+}
+  /* reduce side padding */
+  .hx-wrap {
+    padding: 40px 0;
+    height: auto !important;
+  }
+
+    .hx-glass {
+    height: 100% !important;
+    }
+  /* title center */
+  .hx-title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  /* remove big vertical gaps */
+  .hx-item.mt-5 {
+    margin-top: 25px !important;
+  }
+
+  /* stack columns nicely */
+  .row.gx-5 {
+    --bs-gutter-x: 0;
+  }
+
+ 
+  /* smaller text */
+  .hx-item span {
+    font-size: 15px;
+  }
+
+  .hx-item p {
+    font-size: 14px;
+  }
+
+}
+
+
+/* ============================= */
+/* SMALL MOBILE */
+/* ============================= */
+@media (max-width: 480px) {
+
+   .hx-wrap {
+    padding: 40px 0;
+    height: auto !important;
+  }
+
+    .hx-glass {
+    height: 100% !important;
+    }
+  .hx-title {
+    font-size: 20px;
+  }
+
+  .hx-item span {
+    font-size: 14px;
+  }
+
+  .hx-item p {
+    font-size: 13px;
+  }
+
+}
+.btn-dark{
+  background: #007aff !important;
+    border-radius: 16px !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+    border-radius: 12px !important;
+}
+.estimate-banner-5{
+    background-image: url(/assets/images/img_bac_private_5.jpg) !important; 
+    min-height: 155px !important; 
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    gap: 111px !important;
+    justify-content: center !important;
+}
+
+.btn_reqest_demo {
+    background: #ffff;
+    color: #007AFF;
+    border: 1px solid #007AFF !important;
+    padding: 9px 22px;
+    border-radius: 12px;
+        font-weight: 600 !important;
+}

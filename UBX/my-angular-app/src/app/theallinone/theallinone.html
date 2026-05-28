@@ -1,0 +1,262 @@
+<section
+  class="hero"
+  [ngStyle]="{ 'background-image': 'url(' + bannerImage + ')' }"
+>
+  <div class="overlay">
+    <h1 style="margin-top: 133px;">The All-in-One Backup, Security & Disaster Recovery Appliance</h1>
+
+    <p class="mt-1">
+    Fully managed. Ransomware-proof. Ready to deploy anywhere.
+    </p>
+
+    <!-- Know More Button -->
+    <!-- <div class="mt-4">
+      <button class="btn btn-outline-light btn-outline-light_know px-4 py-2 rounded-0">
+        Know More
+      </button>
+    </div> -->
+  </div>
+</section>
+
+<section class="feature-strip">
+  
+    <div class="row">
+
+      <div
+        class="col-12 col-md-3"
+        *ngFor="let item of features"
+      >
+        <div
+          class="feature-item d-flex align-items-center justify-content-center"
+        >
+          <!-- Icon -->
+          <div class="icon-circle me-2">
+            <i class="fa" [ngClass]="item.icon"></i>
+          </div>
+
+          <!-- Text -->
+          <span class="feature-text">
+            {{ item.title }}
+          </span>
+        </div>
+      </div>
+
+    </div>
+ 
+</section>
+
+<div class="container py-5">
+  <div class="row">
+
+    <!-- LEFT: Title -->
+    <div class="col-12 col-md-3">
+      <h6 class="fw-bold text-uppercase mb-3 mb-md-0 cc_fnt_sive">
+        {{ overview.title }}
+      </h6>
+    </div>
+
+    <!-- RIGHT: Description -->
+    <div class="col-12 col-md-9">
+      <p class="text-secondary lh-lg mb-0 cc_fnt_18">
+        {{ overview.description }}
+      </p>
+       <p class="text-secondary mt-3 lh-lg mb-0 cc_fnt_18">
+        {{ overview.description2 }}
+      </p>
+       <p class="text-secondary mt-3 lh-lg mb-0 cc_fnt_18">
+        {{ overview.description3 }}
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid py-5 business-bg">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold mb-2">{{ heading }}</h2>
+      
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4">
+      <div
+        class="col-12 col-md-6 col-lg-4"
+        *ngFor="let card of cards"
+      >
+        <div class="card h-100 bg-white border-0 rounded-4 shadow">
+
+          <!-- Image wrapper (white bg) -->
+          <div class="p-3">
+            <img
+              [src]="card.image"
+              class="img-fluid rounded-4 w-100"
+              alt=""
+            />
+          </div>
+
+          <div class="card-body pt-2 pl-3">
+            <h6 class="fw-bold text-dark mb-2">
+              {{ card.title }}
+            </h6>
+            <p class="text-muted small mb-0">
+              {{ card.desc }}
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="container-fluid p-0 mb-2">
+  <div
+    class="estimate-banner estimate-banner-2 d-flex align-items-center flex-wrap"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+      Estimate Your Private Cloud 
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn btn-light px-4 fw-medium btn-dark btn-slide-ltr btn-dark">
+        Configure &amp; Estimate <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+      <!-- <button class="btn btn-outline-light px-4 fw-medium btn-slide-ltr">
+        Request Custom Quote →
+      </button> -->
+    </div>
+  </div>
+</div>
+
+<div class="cc_back_clr mt-5">
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="mb-4">
+    <h3 class="head_css">The 6 Layers Of UBX Recovery POD</h3>
+    <p class="mb-0">
+      A vertically integrated platform built across six unified layers to deliver unmatched speed, resilience, security, and cyber-recovery
+    </p>
+  </div>
+
+  <div class="row align-items-start mt-5">
+
+    <!-- LEFT SIDE -->
+    <div class="col-lg-6 col-md-12 cc_toggles">
+
+      <div
+        class="mb-2 mb-3-1"
+        *ngFor="let layer of layersGET"
+      >
+
+        <!-- TOGGLE HEADER -->
+        <div
+          class="layer-toggle"
+          (click)="toggleLayer(layer)"
+          [class.active]="layer.open"
+        >
+
+          <!-- BLUE LINE (ONLY WHEN OPEN) -->
+          <span
+            class="active-line"
+            *ngIf="layer.open"
+          ></span>
+
+          <span class="layer-number">
+            {{ layer.no }}
+          </span>
+
+          <span class="layer-title">
+            {{ layer.title }}
+          </span>
+
+          <span class="ms-auto plus-icon">
+            {{ layer.open ? '−' : '+' }}
+          </span>
+
+        </div>
+
+        <!-- EXPANDED CONTENT -->
+        <div
+          class="layer-expand"
+          *ngIf="layer.open"
+           data-aos="fade-down"
+             data-aos-duration="2500"
+        >
+          <div class="cc_card">
+            <p>
+               <i class="fa fa-long-arrow-right" aria-hidden="true"></i> <span class="ml-2">{{ layer.p }}</span>
+            </p>
+            <ul>
+              <li *ngFor="let point of layer.points">
+                {{ point }}
+              </li>
+            </ul>
+
+            <small class="text-muted">
+              <strong>Capability:</strong> {{ layer.capability }}
+            </small>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+  <div class="col-lg-6 col-md-12 z-index_minus">
+  <div class="container-fluid">
+    <img
+      [src]="layersGET[displayedImageIndex].image"
+      class="img-fluid rounded-4 mb-3"
+      alt="UBX Recovery POD"
+      
+    />
+  </div>
+</div>
+
+  </div>
+</div>
+</div>
+
+
+<!-- <div class="container py-4 mt-5">
+  <div class="model-item" *ngFor="let item of items">
+    <h4 class="model-title">
+      {{ item.title }}
+      <span class="pending">(Pending)</span>
+    </h4>
+
+    <p class="model-desc">
+      {{ item.description }}
+    </p>
+  </div>
+</div> -->
+<app-customresuccess></app-customresuccess>
+<div class="container-fluid p-0 mb-5">
+  <div
+    class="estimate-banner-4 estimate-banner-5 d-flex align-items-center flex-wrap gap-3"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+    Experience enterprise cloud without complexity
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn_reqest_demo  border-white px-4 fw-medium">
+       Request Custom Demo <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+    </div>
+  </div>
+</div>

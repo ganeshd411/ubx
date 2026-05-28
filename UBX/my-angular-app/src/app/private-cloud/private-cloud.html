@@ -1,0 +1,357 @@
+<!-- HERO SECTION -->
+<section
+  class="hero"
+  [ngStyle]="{ 'background-image': 'url(' + bannerImage + ')' }"
+>
+  <div class="overlay">
+    <h1 style="margin-top: 133px;">Private Cloud, Engineered on FlashStack Architecture</h1>
+
+    <p class="mt-1">
+      Built to deliver enterprise performance, resilient data protection,
+      and predictable cost efficiency — without compromise.
+    </p>
+
+    <!-- Know More Button -->
+    <!-- <div class="mt-4">
+      <button class="btn btn-outline-light btn-outline-light_know px-4 py-2 rounded-0">
+        Know More
+      </button>
+    </div> -->
+  </div>
+</section>
+
+<!-- PAGE CONTENT -->
+<!-- FEATURE STRIP -->
+<section class="feature-strip">
+  
+    <div class="row">
+
+      <div
+        class="col-12 col-md-3"
+        *ngFor="let item of features"
+      >
+        <div
+          class="feature-item d-flex align-items-center justify-content-center"
+        >
+          <!-- Icon -->
+          <div class="icon-circle me-2">
+            <i class="fa" [ngClass]="item.icon"></i>
+          </div>
+
+          <!-- Text -->
+          <span class="feature-text">
+            {{ item.title }}
+          </span>
+        </div>
+      </div>
+
+    </div>
+ 
+</section>
+
+<div class="container py-5">
+  <div class="row">
+
+    <!-- LEFT: Title -->
+    <div class="col-12 col-md-3">
+      <h6 class="fw-bold text-uppercase mb-3 mb-md-0 cc_fnt_sive">
+        {{ overview.title }}
+      </h6>
+    </div>
+
+    <!-- RIGHT: Description -->
+    <div class="col-12 col-md-9">
+      <p class="text-secondary lh-lg mb-0">
+        {{ overview.description }}
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid py-5 business-bg">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold mb-2">{{ heading }}</h2>
+      <p class="fw-semibold opacity-75">
+        {{ subHeading }}
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4">
+      <div
+        class="col-12 col-md-6 col-lg-4"
+        *ngFor="let card of cards"
+      >
+        <div class="card h-100 bg-white border-0 rounded-4 shadow">
+
+          <!-- Image wrapper (white bg) -->
+          <div class="p-3">
+            <img
+              [src]="card.image"
+              class="img-fluid rounded-4 w-100"
+              alt=""
+            />
+          </div>
+
+          <div class="card-body pt-2 pl-3">
+            <h6 class="fw-bold text-dark mb-2">
+              {{ card.title }}
+            </h6>
+            <p class="text-muted small mb-0">
+              {{ card.desc }}
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid p-0">
+  <div
+    class="estimate-banner-3 estimate-banner-5 d-flex align-items-center flex-wrap gap-3"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+    Experience enterprise cloud without complexity
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn_reqest_demo  border-white px-4 fw-medium">
+        Request Custom Demo <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<div class="container py-5">
+  <div class="row">
+
+        <div class="col-md-6 d-flex">
+    <div class="position-relative" style="width: 500px; height: 300px;">
+        <img src="/assets/images/private-cloud.jpg"
+            class="rounded"
+            style="object-fit: cover; width: 100%; height: 100%;border-radius: 21px !important;"
+            alt="Architecture Overview">
+
+        <!-- Play button centered -->
+        <button class="btn btn-light position-absolute top-50 start-50 translate-middle">
+        <i class="fa fa-play"></i>
+        </button>
+    </div>
+    </div>
+
+    <!-- Text Content Section -->
+    <div class="col-md-6 d-flex flex-column justify-content-center" id="text-column">
+      <h3>Architecture Overview</h3>
+      <p>
+        Our Private Cloud Runs On FlashStack Architecture, A Cisco Validated Design Co-Engineered With Pure Storage.
+        This Powerful Foundation Unifies Compute, Network, And Storage Into One Cohesive, High-Performance Platform -
+        Delivering Enterprise-Class Speed, Reliability, And Scalability For Mission-Critical Workloads.
+      </p>
+      <div class="mt-3 d-flex">
+        <button class="btn btn-primary me-2 w-50">
+         Request Custom Demo <i class="fa fa-arrow-right ms-1"></i>
+        </button>
+        <button class="btn btn-outline-primary w-50">
+          Request A Callback
+        </button>
+      </div>
+    </div>
+
+    <!-- Image Section -->
+
+
+  </div>
+</div>
+
+  <div class="arch-title">Architecture Layers</div>
+<div class="arch-card cc_cc">
+
+  <!-- Header -->
+  <div class="arch-header">
+  
+
+    <ul class="nav nav-tabs arch-tabs cc_cc" role="tablist">
+      <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#compute">
+          Compute
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#storage">
+          Storage
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#network">
+          Network
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#security">
+          Security
+        </button>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <div class="tab-content p-4 p-5">
+    <p style="
+    font-size: 20px;
+">Cisco UCS Servers</p>
+    <div class="tab-pane fade show active" id="compute">
+      <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Built on enterprise-grade Cisco UCS clusters designed for virtualization and bare-metal workloads.</li>
+            <li class="mt-4">Intent-based management accelerates application deployment and simplifies lifecycle operations.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul>
+            <li>Modular scaling allows seamless expansion without downtime.</li>
+            <li class="mt-4">Optimized for databases, ERP platforms, analytics engines, and custom business applications.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="storage">
+     <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Built on enterprise-grade Cisco UCS clusters designed for virtualization and bare-metal workloads.</li>
+            <li class="mt-4">Intent-based management accelerates application deployment and simplifies lifecycle operations.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul>
+            <li>Modular scaling allows seamless expansion without downtime.</li>
+            <li class="mt-4">Optimized for databases, ERP platforms, analytics engines, and custom business applications.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="network">
+    <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Built on enterprise-grade Cisco UCS clusters designed for virtualization and bare-metal workloads.</li>
+            <li class="mt-4">Intent-based management accelerates application deployment and simplifies lifecycle operations.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul>
+            <li>Modular scaling allows seamless expansion without downtime.</li>
+            <li class="mt-4">Optimized for databases, ERP platforms, analytics engines, and custom business applications.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="security">
+     <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Built on enterprise-grade Cisco UCS clusters designed for virtualization and bare-metal workloads.</li>
+            <li class="mt-4">Intent-based management accelerates application deployment and simplifies lifecycle operations.</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul>
+            <li>Modular scaling allows seamless expansion without downtime.</li>
+            <li class="mt-4">Optimized for databases, ERP platforms, analytics engines, and custom business applications.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<section class="hx-wrap">
+  <div class="hx-bg"></div>
+  <div class="hx-glass"></div>
+
+  <div class="container hx-content">
+    <!-- Title -->
+    <div class="row mb-4">
+      <div class="col-lg-8">
+        <h2 class="hx-title">Security & Compliance</h2>
+        <p class="hx-sub">
+          Security that’s built in, not bolted on | Security is woven into every layer — not added as an afterthought.
+        </p>
+      </div>
+    </div>
+
+    <!-- Feature grid -->
+    <div class="row gx-5">
+      <div class="col-md-4">
+        <div class="hx-item">
+         <span class="d-flex align-items-center"><img class='cc_mg' src="/assets/images/small_icon_1.png">   <span> Isolated Tenancy</span></span>
+          <p>Dedicated VLANs, firewalls, and full network segmentation per client.</p>
+        </div>
+
+        <div class="hx-item mt-5">
+          <span class="d-flex align-items-center"><img class='cc_mg' src="/assets/images/small_icon_2.png"><span>   Compliance</span></span>
+          <p>ISO, GDPR, HIPAA, and RBI guidelines aligned infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="hx-item">
+         <span class="d-flex align-items-center"> <img class='cc_mg' src="/assets/images/small_icon_3.png">   <span> Encryption</span></span>
+          <p>Data encrypted at rest and in transit using enterprise-grade ciphers.</p>
+        </div>
+
+        <div class="hx-item mt-5">
+          <span class="d-flex align-items-center"> <img class='cc_mg' src="/assets/images/small_icon_4.png"> <span>  Access Control</span></span>
+          <p>Role-based authentication and MFA for all administrative actions.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="hx-item">
+         <span class="d-flex align-items-center"><img class='cc_mg' src="/assets/images/small_icon_5.png">  <span> SOC Integration</span></span>
+          <p>Continuous monitoring powered by SIEM and XDR tools.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-customresuccess></app-customresuccess>
+
+<div class="container-fluid p-0">
+  <div
+    class="estimate-banner-4 estimate-banner-5 d-flex align-items-center flex-wrap gap-3"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+    Experience enterprise cloud without complexity
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn_reqest_demo  border-white px-4 fw-medium">
+       Request Custom Demo <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+    </div>
+  </div>
+</div>
+
+
+
+

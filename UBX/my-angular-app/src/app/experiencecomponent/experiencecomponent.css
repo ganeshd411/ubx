@@ -1,0 +1,32 @@
+.estimate-banner-4 {
+    padding: 22px 160px;
+    background-image: url(/assets/images/img_bac_private_1.jpg);
+    min-height: 155px;
+    margin-top: 42px;
+    justify-content: space-around;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+@media (max-width: 576px) {
+
+ 
+  .estimate-banner-4 {
+  
+    background-image: url(/assets/images/img_bac_private_1.jpg);
+     min-height: 155px;
+    margin-top: 42px;
+    justify-content: space-around;
+    object-fit: cover;
+    gap:15px !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+ .estimate-banner-4 h5{
+  text-align: center !important;
+}
+}

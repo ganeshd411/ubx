@@ -1,0 +1,43 @@
+<div class="cc_bcg mt-5">
+<div class="container py-5">
+  <h2 class="cs-title text-left">Customer Success Stories</h2>
+  <p class="cs-subtitle text-left mb-5">
+    Our cloud products (infrastructure, platform, and AI services) help organisations reduce cost, increase reliability, and unlock new capabilities. Browse short summaries or download full case study PDFs.
+  </p>
+
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let item of successList">
+      <div class="cs-card h-100">
+        <div class="cs-image-wrap">
+          <img [src]="item.image" alt="Success story" />
+        </div>
+
+        <div class="cs-content">
+          <div class="cs-block">
+            <span class="cs-heading">Challenge</span>
+            <p>{{ item.challenge }}</p>
+          </div>
+
+          <div class="cs-block">
+            <span class="cs-heading">Solution</span>
+            <p>{{ item.solution }}</p>
+          </div>
+
+          <div class="cs-block">
+            <span class="cs-heading">Outcome</span>
+            <p>{{ item.outcome }}</p>
+          </div>
+
+          <a href="#" class="cs-link">Read Full Story</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-left mt-5">
+    <button class="btn cs-view-btn">
+      View All
+    </button>
+  </div>
+</div>
+</div>

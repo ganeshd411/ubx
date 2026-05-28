@@ -1,0 +1,75 @@
+.modal {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark blur background */
+.custom-modal {
+  backdrop-filter: blur(6px);
+}
+
+/* Main popup card */
+.request-demo-card {
+  border-radius: 22px;
+  padding: 10px 20px;
+  border: none;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Labels */
+.form-label {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #007AFF;
+  border: none;
+  border-radius: 10px;
+  height: 45px;
+   width: 150px;
+}
+
+
+.btn-light {
+ border-radius: 10px;
+    height: 45px;
+    border: 1px solid #007AFF;
+    color: #007AFF;
+    width: 150px;
+}
+.text-right{
+  text-align: right
+}
+.form-control {
+    font-size: 14px !important;
+}
+.form-select {
+   font-size: 14px !important;
+}
+.modal.show .modal-dialog {
+   min-width: 615px !important;
+}
+
+.loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}

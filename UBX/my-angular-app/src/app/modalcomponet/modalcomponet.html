@@ -1,0 +1,109 @@
+
+
+<div #autoModal class="modal fade custom-modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content request-demo-card">
+
+      <!-- HEADER -->
+      <div class="modal-header border-0">
+        <h4 class="fw-semibold mb-0">Request Demo</h4>
+        <button type="button" class="btn-close" (click)="closeModal()"></button>
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body pt-0">
+
+        <form [formGroup]="demoForm" (ngSubmit)="submitForm()">
+
+<div class="row g-3">
+
+  <!-- FIRST NAME -->
+  <div class="col-md-6">
+    <label class="form-label">First Name</label>
+    <input class="form-control" formControlName="first_name"  placeholder="Enter your first name">
+    <small class="text-danger" *ngIf="demoForm.get('first_name')?.touched && demoForm.get('first_name')?.invalid">
+      First name required
+    </small>
+  </div>
+
+  <!-- LAST NAME -->
+  <div class="col-md-6">
+    <label class="form-label">Last Name</label>
+    <input class="form-control" formControlName="last_name" placeholder="Enter your last name">
+    <small class="text-danger" *ngIf="demoForm.get('last_name')?.touched && demoForm.get('last_name')?.invalid">
+      Last name required
+    </small>
+  </div>
+
+  <!-- PHONE -->
+  <div class="col-md-6">
+    <label class="form-label">Phone</label>
+    <input class="form-control" formControlName="phone" placeholder="Enter your mobile number">
+    <small class="text-danger" *ngIf="demoForm.get('phone')?.touched && demoForm.get('phone')?.invalid">
+      Enter valid 10 digit phone
+    </small>
+  </div>
+
+  <!-- EMAIL -->
+  <div class="col-md-6">
+    <label class="form-label">Email</label>
+    <input class="form-control" formControlName="email"  placeholder="Enter your email address">
+    <small class="text-danger" *ngIf="demoForm.get('email')?.touched && demoForm.get('email')?.invalid">
+      Enter valid email
+    </small>
+  </div>
+
+  <!-- ENQUIRY -->
+  <div class="col-12">
+    <label class="form-label">Nature Of Enquiry</label>
+    <select class="form-select" formControlName="nature_of_enquiry">
+      <option value="">Select</option>
+      <option>Cloud Migration</option>
+      <option>Backup</option>
+    </select>
+  </div>
+
+  <!-- LOOKING FOR -->
+  <div class="col-12">
+    <label class="form-label">I Am Looking For</label>
+    <select class="form-select" formControlName="looking_for">
+      <option value="">Select</option>
+      <option>General Purpose</option>
+      <option>Compute Optimized</option>
+       <option>Memory Optimized</option>
+      <option>GPU Enabled</option>
+      <option>High Performance Compute (HPC)</option>
+    </select>
+  </div>
+
+</div>
+
+<div class="text-right mt-4">
+  <button type="button" class="btn btn-light me-3" (click)="closeModal()">Cancel</button>
+
+  <button class="btn btn-primary"
+          type="submit"
+          >
+    submit
+  </button>
+</div>
+
+</form>
+
+      </div>
+
+      <!-- FOOTER -->
+      
+
+    </div>
+  </div>
+</div>
+
+
+<div *ngIf="isSubmitting" class="loader-overlay">
+  <div class="spinner-border text-light" role="status"></div>
+</div>
+
+
+<app-success-modal *ngIf="showSuccess" (closed)="showSuccess = false"></app-success-modal>
+<app-error-modal *ngIf="showError"></app-error-modal>

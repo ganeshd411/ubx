@@ -1,0 +1,423 @@
+
+<div class="image-container">
+
+<div class="video-wrapper">
+  <video
+    #heroVideo
+    muted
+    loop
+    playsinline
+    webkit-playsinline
+    preload="auto"
+    class="bg-video"
+  >
+    <source
+      src="assets/images/home_page_mobile.mp4"
+      type="video/mp4"
+      media="(max-width: 768px)"
+    />
+
+    <source src="assets/images/home_pag_vid_new.mp4" type="video/mp4" />
+  </video>
+
+
+  <div class="text-container">
+  <div class="overlay-text special-font">
+    <span class='fnt_bold'>Accelerate</span> <span class='fnt_light'>Enterprise Growth with </span><br>
+    <span class='fnt_bold'>Flashstack Cloud Suite</span>
+    <p class="fnt_lighter">Drive business innovation and operational excellence with the secure, scalable & high‑performance private cloud.</p>
+     <div class="mt-7">
+    <button class="btn btn-primary btn-sm px-4 py-2 rounded-2" style="font-size: 18px;    border-radius: 16px !important;" routerLink="/private">
+      Explore FlashStack Cloud <i class="fa fa-arrow-right ms-1"></i>
+    </button>
+  </div>
+  </div>
+</div>
+
+
+
+</div>
+</div>
+
+<!-- <div class="div_2 "> -->
+<div class="div_2 ">
+  <p>UBX Engineering Capabilities</p>
+  </div>
+
+<div class="container-fluid p-0">
+  <div class="d-flex expand-container">
+
+    <div
+      class="expand-card position-relative text-white"
+      *ngFor="let item of cards;let i = index"
+      [ngClass]="{ 'css_border_right': i < 3 }"
+      [style.backgroundImage]="'url(' + item.image + ')'"
+    >
+      <div class="overlay d-flex align-items-end p-3">
+        <div class="w-100">
+          <h3 class="h5 mb-2">{{ item.title }}</h3>
+          <p class="desc mb-2">{{ item.desc }}</p>
+          <!-- <a class="text-white text-decoration-underline">View More</a> -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<!-- <div class="div_3 hero-section-head">
+  <p [class.scrolled]="isScrolled">Protect, Scale, Innovate with FlashStack Cloud Suite</p>
+  </div> -->
+    <div class="div_3 hero-section-head ">
+   FlashStack Cloud Suite
+  </div>
+
+ 
+<div class="container-fluid py-3">
+  <div class="row g-3 horizontal-scroll">
+
+    <div class="col-auto" *ngFor="let item of cardslist;let i = index" [routerLink]="item.routePath">
+     <div
+        class="product-card position-relative text-white"
+        [style.backgroundImage]="'url(' + item.image + ')'"
+        data-aos="fade-up"
+        [attr.data-aos-delay]="i * 50"
+        [attr.data-aos-duration]="3200 + i * 300"
+      >
+        <!-- Top-right icon -->
+        <!-- <div class="icon-circle position-absolute top-0 end-0 m-3">
+          ↗
+        </div> -->
+
+           <div class="icon-circle position-absolute top-0 end-0 m-3">
+          <i class="fa fa-arrow-right"></i>
+        </div>
+
+        <!-- Bottom content -->
+        <div class="card-content position-absolute bottom-0 start-0 p-3">
+          <h6 class="fw-semibold mb-1">{{ item.title }}</h6>
+          <p class="small mb-0 opacity-75 desc1">
+            {{ item.desc }}
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container-fluid p-0">
+  <div
+    class="estimate-banner estimate-banner-2 d-flex align-items-center flex-wrap"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+      Estimate Your Private Cloud 
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <a class="btn btn-light px-4 fw-medium btn-slide-ltr btn-dark">
+        Configure &amp; Estimate <i class="fa fa-arrow-right ms-1"></i>
+      </a>
+
+      <!-- <button class="btn btn-outline-light px-4 fw-medium btn-slide-ltr">
+        Request Custom Quote →
+      </button> -->
+    </div>
+  </div>
+</div>
+
+
+ <div class="div_3">
+   Flashstack is Powered By
+  </div>
+  <!-- <div class="container mt-4">
+  <div class="row">
+  <div class="col-3"><img src="assets/images/Partnerlogos-1.svg"  alt="">
+</div>
+  <div class="col-3"><img src="assets/images/Partnerlogos-2.svg" class="img-fluid" alt="">
+</div>
+  <div class="col-3"><img src="assets/images/Partnerlogos-3.svg" class="img-fluid" alt="">
+</div>
+  <div class="col-3"><img src="assets/images/Partnerlogos-4.svg" class="img-fluid" alt="">
+</div>
+</div>
+</div> -->
+
+<div class="hero-section">
+
+  <!-- BACKGROUND IMAGE -->
+  <div class="hero-bg"></div>
+
+  <div class="container cc_cc" data-aos="fade-left" data-aos-offset="200" data-aos-duration="300">
+    <div class="row justify-content-end ">
+      <div class="col-12 col-lg-6">
+
+        <!-- CARD WITH TABS -->
+        <div class="card custom-card">
+
+          <!-- Tabs -->
+          <ul class="nav nav-tabs border-0 mb-4 justify-content-between cc_tabs">
+            <li class="nav-item">
+              <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#cisco">
+                Cisco
+              </button>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#veeam">
+                Veeam
+              </button>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#pure">
+                Pure Storage
+              </button>
+            </li>
+            <li class="nav-item">
+              <button class="nav-link" data-bs-toggle="tab" data-bs-target="#arista">
+                Arista
+              </button>
+            </li>
+          </ul>
+
+          <!-- Content -->
+          <div class="tab-content text-white">
+
+            <div class="tab-pane fade show active" id="cisco">
+              <img src="assets/images/Partnerlogos-1.svg"   class="img-fluid" alt="">
+              <h4 class="fw-bold mb-3 mt-4">Focus On Security And Simplicity</h4>
+              <p>
+               Cisco simplifies complexity and secures your entire ecosystem. Get one integrated platform that unifies networking, security, and cloud, giving you unparalleled visibility and control.
+              </p>
+            </div>
+
+            <div class="tab-pane fade" id="veeam">
+              <img src="assets/images/Partnerlogos-4.svg"  class="img-fluid" alt="">
+              <h4 class="fw-bold mb-3 mt-4">Modern Data Protection</h4>
+              <p>
+                Veeam ensures availability and resilience of enterprise data
+                across hybrid cloud environments.
+              </p>
+            </div>
+
+            <div class="tab-pane fade" id="pure">
+              <img src="assets/images/Partnerlogos-2.svg"  class="img-fluid" alt="">
+              <h4 class="fw-bold mb-3 mt-4">Storage Without Complexity</h4>
+              <p>
+                Pure Storage delivers fast, secure, and scalable solutions
+                with a cloud-ready architecture.
+              </p>
+            </div>
+
+            <div class="tab-pane fade" id="arista">
+              <img src="assets/images/Partnerlogos-3.svg"   class="img-fluid" alt="">
+              <h4 class="fw-bold mb-3 mt-4">Cloud Networking Excellence</h4>
+              <p>
+                Arista builds scalable, programmable networks for modern
+                data centers and cloud computing.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<div class="container-fluid p-0">
+  <div
+    class="estimate-banner-1 estimate-banner-5 d-flex align-items-center flex-wrap gap-3"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+     Experience enterprise cloud without complexity
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn_reqest_demo  border-white px-4 fw-medium">
+        Request Custom Demo <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+    </div>
+  </div>
+</div>
+
+<section class="enterprise-section mt-5" >
+  <div class="enterprise-bg"></div>
+
+  <div class="container text-white slide-80-wrapper">
+    <p class="main_hdc">Built for Enterprise Confidence</p>
+    <p class="mb-4">Health Corp trusts Flashstack Private Cloud to safeguard patient data while scaling critical applications.</p>
+
+    <!-- SLIDER -->
+    <div class="slider-row">
+      
+      <div
+        class="slide-card"
+        *ngFor="let slide of visibleSlides;let i = index"
+         data-aos="fade-left"
+          [attr.data-aos-delay]="i * 200"
+          
+      >
+      
+        <img
+          [src]="slide.img"
+          class="img-fluid"
+         
+        />
+        <span class="slide-title">{{ slide.title }}</span>
+      </div>
+    </div>
+
+    <!-- BOTTOM ICONS -->
+    <div class="slider-controls">
+     
+      <button (click)="next()"><i class="fa fa-chevron-left" aria-hidden="true"></i> </button>
+       <button (click)="prev()"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="blogs-section py-5 mt-4" >
+  <div class="container">
+     
+    <div class="row">
+
+      <!-- LEFT -->
+      <div class="col-lg-5 mb-4 mb-lg-0">
+       <h2 class="fw-bold mb-3 ">Blogs & Articles</h2>
+        <p class="text-muted mb-4 ">
+          Welcome to our blog! Dive into insightful articles,
+          expert opinions, and the latest trends at <strong>UBXCloud™</strong>
+        </p>
+
+        <img
+          src="assets/images/leftside_img.jpg"
+          class="img-fluid mt-3 cc_img_setp"  style="border-radius: 28px;"
+          alt="Blogs" data-aos="fade-up" data-aos-duration="2000"
+        />
+      </div>
+
+      <!-- RIGHT -->
+        <div class="col-lg-1"></div>
+      <div class="col-lg-6">
+        <div
+          class="blog-item d-flex align-items-center mb-5"
+          *ngFor="let blog of blogs"
+        >
+          <div class="blog-text flex-grow-1">
+            <small class="text-muted">
+              {{ blog.date }} | {{ blog.time }}
+            </small>
+
+            <h6 class="fw-semibold mt-1">
+              {{ blog.title }}
+            </h6>
+
+            <small class="text-muted">
+              {{ blog.readTime }}
+            </small>
+          </div>
+
+          <div>
+          <img
+            [src]="blog.image"
+            class="blog-img ms-3"
+            alt="Blog image" data-aos="fade-left"
+          />
+          </div>
+        </div>
+
+        <div class="text-center mt-4 ">
+          <button class="view_more btn px-4 btn_view_more">
+            View More Blogs
+          </button>
+        </div>
+      </div>
+
+       
+    </div>
+  </div>
+</section>
+
+<app-experiencecomponent></app-experiencecomponent>
+
+<div class="container my-5 margin_tp">
+
+  <div class="newsletter-wrap position-relative overflow-hidden">
+    
+    <!-- Background image -->
+    <img
+      src="assets/images/bg-image.jpg"
+      class="newsletter-bg"
+      alt="background"
+    />
+
+    <div class="row align-items-center g-0 position-relative z-2">
+      
+      <!-- LEFT IMAGE SECTION -->
+      <div class="col-lg-6 d-none d-lg-flex  text-center">
+        <div class="left-image-wrap position-relative">
+          
+          <!-- U shape -->
+         
+
+          <!-- Person image -->
+          <img
+            src="assets/images/person-1.jpeg"
+            class="person-img"
+            alt="person"
+          />
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-lg-6 col-12 p-5 text-white">
+        <h2 class="fw-bold mb-3">
+          Subscribe To Our <br /> Latest Newsletter
+        </h2>
+
+        <p class="text-light p-0 m-0">
+          Get the latest updates on new features, best practices,
+          
+        </p>
+         <p class="text-light mb-4">
+        
+          and cloud trends delivered to your inbox.
+        </p>
+
+       <form class="newsletter-form position-relative">
+        <input
+          type="email"
+          class="form-control newsletter-input"
+          placeholder="Enter your email"
+        />
+
+        <button type="submit" class="btn newsletter-btn">
+          Subscribe →
+        </button>
+      </form>
+      </div>
+
+    </div>
+  </div>
+  
+</div>
+
+
+
+
+
+
+
+

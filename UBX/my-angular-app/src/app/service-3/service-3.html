@@ -1,0 +1,211 @@
+<div class="container-fluid my-5 cc_top">
+  <div class="service-banner position-relative overflow-hidden">
+
+    <!-- Image -->
+    <img
+      src="/assets/images/service_3.jpg"
+      class="img-fluid w-100 service-banner-img"
+      alt="Services"
+    />
+
+    <!-- Overlay -->
+    <div class="service-banner-overlay"></div>
+
+    <!-- Center Text -->
+    <div class="service-banner-text text-center text-white">
+      <h2 class="mb-2">Services</h2>
+      <p class="mb-0">
+        Home <span class="opacity-75"> ›› Deployment as a Servic</span>
+      </p>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container pt-3 pb-3">
+  <div class="row">
+
+    <!-- LEFT: Title -->
+    <div class="col-12 col-md-5">
+      <h6 class="fw-bold text-uppercase mb-3 mb-md-0 cc_fnt_sive">
+        {{ overview.title }}
+      </h6>
+    </div>
+
+    <!-- RIGHT: Description -->
+    <div class="col-12 col-md-7">
+      <p class="text-secondary lh-lg mb-0 cc_fnt_18">
+        {{ overview.description }}
+      </p>
+      
+      
+    </div>
+
+  </div>
+</div>
+
+<div class="benefits-section py-5">
+  <div class="container">
+
+    <h2 class="text-center mb-5 fw-bold">
+      Key Benefits and Features
+    </h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <div
+        class="col-xl-4 col-lg-4 col-md-6 col-sm-12"
+        *ngFor="let item of benefits"
+      >
+        <div class="benefit-card h-100">
+
+          <div class="icon-wrap">
+             <img  src="assets/images/Security1.png" alt="icon">
+          </div>
+
+          <p>{{ item.text }}</p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+<app-experiencecomponent></app-experiencecomponent>
+
+
+<div class="deliverables-wrapper py-5">
+  <div class="container">
+
+    <!-- Title -->
+    <h2 class="text-center fw-bold mb-5">
+      Key Deliverables
+    </h2>
+
+    <!-- Grid -->
+    <div class="row g-4">
+      <div
+        *ngFor="let item of deliverables"
+        [ngClass]="item.cols"
+      >
+        <div
+          class="deliverable-card h-100 d-flex align-items-center justify-content-center text-center p-3"
+        >
+          {{ item.title }}
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="engagement-wrapper py-5">
+  <div class="container">
+
+    <!-- Title -->
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold">Engagement Approach</h2>
+      <p class="opacity-75 mt-2">
+        Helping businesses move critical systems to modern platforms with zero downtime and full security assurance.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4 justify-content-center">
+      <div
+        class="col-12 col-md-6 col-lg-4"
+        *ngFor="let item of steps"
+      >
+        <div class="engagement-card h-100">
+
+          <!-- Image -->
+          <div class="image-wrapper">
+            <img [src]="item.image" [alt]="item.title" />
+          </div>
+
+          <!-- Content -->
+          <div class="card-body text-center p-4">
+            <div class="d-flex">
+            <div class="step-badge mb-2">
+              {{ item.step }}
+            </div>
+
+            <div class="h5">
+            <h5 class="fw-bold me-2" style="margin: 0;padding-left: 11px;">
+              {{ item.title }}
+            </h5>
+            </div>
+            </div>
+
+            <p class="small text-muted">
+              {{ item.description }}
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<div class="container pt-5">
+     <div class="text-center mb-5">
+      <h2 class="fw-bold">Additional Service Add-Ons</h2>
+      <p class="opacity-75"  style="max-width: 65%;margin: auto;padding: 28px;">
+       UBX give some of the additional add-ons Office ipsum you must be muted. Take dive pulling growth revision. Productize email enable shoot nor eat replied diarize support any. Put low-hanging finish.
+      </p>
+    </div>
+  <div
+    class="row align-items-center cc_vcard_style"
+    *ngFor="let service of services"
+    [ngClass]="{ 'flex-md-row-reverse': service.reverse }"
+  >
+
+    <!-- Text -->
+    <div class="col-md-5">
+      <h5 class="fw-bold mb-3">➜ {{ service.title }}</h5>
+      <ul class="text-muted">
+        <li *ngFor="let point of service.points">
+          {{ point }}
+        </li>
+      </ul>
+    </div>
+
+    <!-- Image -->
+    <div class="col-md-6 text-center">
+      <img
+        [src]="service.image"
+        class="img-fluid rounded-4 shadow service-img shadow"
+        alt="{{ service.title }}"
+      />
+    </div>
+
+  </div>
+
+</div>
+
+ <app-customresuccess></app-customresuccess>
+
+  <div class="container my-5">
+  <div class="cta-wrapper">
+
+    <!-- LEFT CONTENT PANEL -->
+    <div class="cta-content">
+      <h2>
+        Want To Discuss Your<br>
+        Business Requirement
+      </h2>
+
+      <p>no worries, We are here to help you</p>
+
+      <button class="btn btn-light cta-btn">
+        Get In Touch
+      </button>
+    </div>
+
+  </div>
+</div>

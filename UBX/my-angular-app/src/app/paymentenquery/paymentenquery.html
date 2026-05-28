@@ -1,0 +1,176 @@
+<div class="container-fluid py-4 bg-light" [formGroup]="form" style="margin-top: 73px;">
+
+  <!-- PAGE TITLE -->
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h4 class="fw-semibold">Configure & Estimate</h4>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- ===================================== -->
+    <!-- LEFT SIDE : CONFIGURATION FORM -->
+    <!-- ===================================== -->
+    <div class="col-lg-8">
+      <div class="card shadow-sm border-0 p-4">
+
+        <h6 class="fw-semibold mb-3">Configure your cloud environment</h6>
+
+        <div class="row g-3">
+
+          <!-- Servers -->
+          <div class="col-md-6">
+            <label class="form-label">Number Of Servers</label>
+            <select class="form-select" formControlName="servers">
+              <option [value]="1">1</option>
+              <option [value]="2">2</option>
+              <option [value]="3">3</option>
+              <option [value]="4">4</option>
+            </select>
+          </div>
+
+          <!-- Instance -->
+          <div class="col-md-6">
+            <label class="form-label">Instance Type</label>
+            <select class="form-select" formControlName="instanceType">
+              <option value="">Select</option>
+              <option>General Purpose</option>
+              <option>Compute Optimized</option>
+              <option>Memory Optimized</option>
+              <option>GPU Enabled</option>
+              <option>HPC</option>
+            </select>
+          </div>
+
+          <!-- Storage -->
+          <div class="col-md-6">
+            <label class="form-label">Storage</label>
+            <select class="form-select" formControlName="storage">
+              <option value="">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+
+          <!-- Backup -->
+          <div class="col-md-6">
+            <label class="form-label">Backup Frequency</label>
+            <select class="form-select" formControlName="backup">
+              <option value="">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+
+        </div>
+
+        <hr class="my-4">
+
+        <h6 class="fw-semibold mb-3">Optional Add-ons</h6>
+
+        <div class="row g-3">
+
+          <!-- Firewall -->
+          <div class="col-md-6">
+            <label class="form-label">Firewall</label>
+            <select class="form-select" formControlName="security">
+              <option value="">No</option>
+              <option value="yes">Yes</option>
+            </select>
+          </div>
+
+          <!-- Encryption -->
+          <div class="col-md-6">
+            <label class="form-label">Encryption</label>
+            <select class="form-select">
+              <option>Select</option>
+            </select>
+          </div>
+
+          <!-- Monitoring -->
+          <div class="col-md-6">
+            <label class="form-label">Monitoring</label>
+            <select class="form-select">
+              <option>Select</option>
+            </select>
+          </div>
+
+          <!-- Managed -->
+          <div class="col-md-6">
+            <label class="form-label">Managed Services</label>
+            <select class="form-select">
+              <option>Select</option>
+            </select>
+          </div>
+
+        </div>
+
+        <p class="text-muted small mt-4">
+          NOTE: Demo estimator for illustration purpose only — integrate with your calculator later
+        </p>
+
+      </div>
+    </div>
+
+
+    <!-- ===================================== -->
+    <!-- RIGHT SIDE : LIVE SUMMARY -->
+    <!-- ===================================== -->
+    <div class="col-lg-4">
+      <div class="card shadow-sm border-0">
+
+        <div class="card-header bg-primary text-white fw-semibold">
+          View Summary
+        </div>
+
+        <div class="card-body">
+
+          <div class="d-flex justify-content-between mb-2">
+            <span>Total Servers</span>
+            <span>${{ summary.servers }}</span>
+          </div>
+
+          <div class="d-flex justify-content-between mb-2">
+            <span>Storage</span>
+            <span>${{ summary.storage }}</span>
+          </div>
+
+          <div class="d-flex justify-content-between mb-2">
+            <span>Backup & Recovery</span>
+            <span>${{ summary.backup }}</span>
+          </div>
+
+          <div class="d-flex justify-content-between mb-3">
+            <span>Security</span>
+            <span>${{ summary.security }}</span>
+          </div>
+
+          <hr>
+
+          <p class="text-muted small">
+            This estimation cost is excluding taxes
+          </p>
+
+          <div class="d-flex justify-content-between fw-bold fs-5">
+            <span>Total Cost</span>
+            <span>${{ summary.total }} / Month</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- ===================================== -->
+  <!-- FOOTER BUTTONS -->
+  <!-- ===================================== -->
+  <div class="d-flex justify-content-between align-items-center mt-4">
+    <button class="btn btn-outline-primary">
+      Talk To Sales
+    </button>
+
+    <button class="btn btn-primary">
+      Email This Estimate
+    </button>
+  </div>
+
+</div>

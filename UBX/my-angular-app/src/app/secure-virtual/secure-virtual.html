@@ -1,0 +1,339 @@
+<section
+  class="hero"
+  [ngStyle]="{ 'background-image': 'url(' + bannerImage + ')' }"
+>
+  <div class="overlay">
+    <h1 style="margin-top: 133px;">Secure Virtual Desktops for a Modern Workforce</h1>
+
+    <p class="mt-1">
+     Built around your security, performance, compliance, and scalability needs — not a one-size-fits-all VDI
+    </p>
+
+    <!-- Know More Button -->
+    <!-- <div class="mt-4">
+      <button class="btn btn-outline-light btn-outline-light_know px-4 py-2 rounded-0">
+        Know More
+      </button>
+    </div> -->
+  </div>
+</section>
+
+<section class="feature-strip">
+  
+    <div class="row justify-content-between">
+
+      <div
+        class="col-12 col-md-2"
+        *ngFor="let item of features"
+      >
+        <div
+          class="feature-item d-flex align-items-center justify-content-center"
+        >
+          <!-- Icon -->
+          <div class="icon-circle me-2">
+            <i class="fa" [ngClass]="item.icon"></i>
+          </div>
+
+          <!-- Text -->
+          <span class="feature-text">
+            {{ item.title }}
+          </span>
+        </div>
+      </div>
+
+    </div>
+ 
+</section>
+
+<div class="container py-5">
+  <div class="row">
+
+    <!-- LEFT: Title -->
+    <div class="col-12 col-md-3">
+      <h6 class="fw-bold text-uppercase mb-3 mb-md-0 cc_fnt_sive">
+        {{ overview.title }}
+      </h6>
+    </div>
+
+    <!-- RIGHT: Description -->
+    <div class="col-12 col-md-9">
+      <p class="text-secondary lh-lg mb-0">
+        {{ overview.description }}
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container">
+    <h3 class="text-center" style="font-size: 28px;font-weight: 700;">Business-First VDI Approach</h3>
+  <div class="row mt-5">
+
+        <div class="col-md-6 d-flex justify-content-center">
+    <div class="position-relative" style="width: 500px; height: 336px;">
+        <img src="/assets/images/business_first.jpg"
+           
+            style="object-fit: cover; width: 100%; height: 100%; border-radius: 28px;"
+            alt="Architecture Overview">
+
+        <!-- Play button centered -->
+        <button class="btn btn-light position-absolute top-50 start-50 translate-middle">
+        <i class="fa fa-play"></i>
+        </button>
+    </div>
+    </div>
+    
+    <!-- Text Content Section -->
+    <div class="col-md-6 d-flex flex-column justify-content-center" id="text-column">
+      <h3>Why UBX for VDI?</h3>
+      <p>
+       Choosing a VDI provider is not about technology alone — it’s about how well the solution aligns with your business requirements.
+      </p>
+      <ul>
+        <li>Your users and workloads</li>
+        <li>Your security and compliance requirements</li>
+        <li>Your performance expectations</li>
+        <li>Your growth and scalability plans</li>
+      </ul>
+      <p>
+      Our VDI solutions are tailored, not templated — ensuring the right balance of security, user experience, and cost. </p>
+      <div class="mt-3 d-flex">
+        <button class="btn btn-primary me-2 w-50">
+         Request Custom Demo <i class="fa fa-arrow-right ms-1"></i>
+        </button>
+        <button class="btn btn-outline-primary w-50">
+          Request A Callback
+        </button>
+      </div>
+    </div>
+
+    <!-- Image Section -->
+
+
+  </div>
+</div>
+
+<div class="p-0 mb-2">
+  <div
+    class="estimate-banner  estimate-banner-2 d-flex align-items-center flex-wrap"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+      Estimate Your Private Cloud 
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn btn-light px-4 fw-medium btn-slide-ltr btn-dark">
+        Configure &amp; Estimate <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+      <!-- <button class="btn btn-outline-light px-4 fw-medium btn-slide-ltr">
+        Request Custom Quote →
+      </button> -->
+    </div>
+  </div>
+</div>
+
+
+<div class="cc_back_clr mt-5">
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="mb-4">
+    <h3 class="head_css">Our VDI Solutions</h3>
+    <p class="mb-0">
+      We deliver VDI based on your operational and compliance needs:
+    </p>
+  </div>
+
+  <div class="row align-items-start">
+
+    <!-- LEFT SIDE -->
+    <div class="col-lg-6 col-md-12 cc_toggles">
+
+      <div
+        class="mb-2 mb-3-1"
+        *ngFor="let layer of layersGET"
+      >
+
+        <!-- TOGGLE HEADER -->
+        <div
+          class="layer-toggle"
+          (click)="toggleLayer(layer)"
+          [class.active]="layer.open"
+        >
+
+          <!-- BLUE LINE (ONLY WHEN OPEN) -->
+          <span
+            class="active-line"
+            *ngIf="layer.open"
+          ></span>
+
+          <span class="layer-number">
+            {{ layer.no }}
+          </span>
+
+          <span class="layer-title">
+            {{ layer.title }}
+          </span>
+
+          <span class="ms-auto plus-icon">
+            {{ layer.open ? '−' : '+' }}
+          </span>
+
+        </div>
+
+        <!-- EXPANDED CONTENT -->
+        <div
+          class="layer-expand"
+          *ngIf="layer.open"
+        >
+          <div class="cc_card">
+            <ul class="list-unstyled">
+              <li *ngFor="let point of layer.points">
+                {{ point }}
+              </li>
+            </ul>
+
+            <small class="text-muted">
+              <strong>Capability:</strong> {{ layer.capability }}
+            </small>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+   <div class="col-lg-6 col-md-12 z-index_minus">
+  <div class="container-fluid">
+
+   
+      <img
+       
+       [src]="layersGET[displayedImageIndex].image"
+        class="img-fluid rounded-4 mb-3"
+        alt="UBX Recovery POD"
+      />
+   
+
+  </div>
+</div>
+
+  </div>
+</div>
+</div>
+
+
+<div class="container-fluid py-5 business-bg">
+  <div class="container">
+
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold mb-2">{{ heading }}</h2>
+      <p>UBX provides a fully managed VDI service that covers the entire lifecycle — from initial assessment through ongoing operations and support. Our approach ensures your virtual desktop environment aligns with your business, security, and performance requirements</p>
+    </div>
+
+    <div class="row g-4">
+      <div
+        class="col-12 col-md-6 col-lg-3"
+        *ngFor="let card of cards; let i = index"
+        
+      >
+        <div class="card custom-card border-0 rounded-4 shadow h-100" style="border-radius: 21px !important;">
+
+          <!-- IMAGE (hide when expanded) -->
+          <div class="p-3" *ngIf="!card.open"  data-aos="zoom-in"
+         data-aos-duration="800">
+            <img 
+              [src]="card.image"
+              class="img-fluid rounded-4 w-100 cc_brd_r1"
+              alt=""
+            />
+          </div>
+
+          <!-- CONTENT -->
+          <div class="card-body pt-2 px-3 d-flex flex-column">
+
+            <h6 class="fw-bold text-dark mb-2 mt-3">
+              {{ card.title }}
+            </h6>
+
+            <!-- short text -->
+            <p class="text-muted small" *ngIf="!card.open">
+              {{ card.shortDesc }}
+            </p>
+
+            <!-- full text -->
+            <p class="text-muted small flex-grow-1" *ngIf="card.open" data-aos="fade-up"
+   data-aos-duration="1200"
+   data-aos-easing="ease-out-cubic">
+              {{ card.fullDesc }}
+            </p>
+
+            <!-- toggle -->
+            <a class="toggle-link mt-auto" (click)="toggleCard(i)">
+              {{ card.open ? 'Show Less' : 'Show More' }}
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<div class="container">
+   
+  <div class="row mt-5 gap-5">
+
+        <div class="col-md-4 d-flex justify-content-center">
+    <div class="position-relative" style="width: 500px; height:461px;">
+        <img src="/assets/images/vdi_service.jpg"
+            class="rounded-5"
+            style="object-fit: cover; width: 100%; height: 100%;"
+            alt="Architecture Overview">
+
+        <!-- Play button centered -->
+       
+    </div>
+    </div>
+    
+    <!-- Text Content Section -->
+    <div class="col-md-7 d-flex flex-column justify-content-center" id="text-column">
+      <h3>Security & Compliance</h3>
+      <p>
+       Security is built into every layer of our VDI platform</p>
+      <p>
+     UBX manages the full VDI lifecycle: </p>
+      <ul>
+        <li>Centralized data and application control</li>
+        <li>Role-based access and directory permissions</li>
+        <li>Secure remote access</li>
+        <li>Compliance-aligned environments (HIPAA, PCI-DSS, SOC, SSAE)</li>
+         <li>Continuous monitoring and protection</li>
+      </ul>
+      <p>
+     Your data stays protected — regardless of where users connect from. </p>
+      <div class="mt-3 d-flex">
+        
+        <button class="btn btn-outline-primary w-100">
+          Show More
+        </button>
+      </div>
+    </div>
+
+    <!-- Image Section -->
+
+
+  </div>
+</div>
+
+<app-customresuccess></app-customresuccess>
+<app-experiencecomponent></app-experiencecomponent>

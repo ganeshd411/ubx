@@ -1,0 +1,332 @@
+<section
+  class="hero"
+  [ngStyle]="{ 'background-image': 'url(' + bannerImage + ')' }"
+>
+  <div class="overlay">
+    <h1 style="margin-top: 133px;">Next-Generation Object Storage for AI, Data Lakes, Backup, and Cloud Workloads</h1>
+
+    <p class="mt-1">
+    Secure, scalable storage for AI, data lakes, media, IoT, and backups
+    </p>
+
+    <!-- Know More Button -->
+    <!-- <div class="mt-4">
+      <button class="btn btn-outline-light btn-outline-light_know px-4 py-2 rounded-0">
+        Know More
+      </button>
+    </div> -->
+  </div>
+</section>
+
+<section class="feature-strip">
+  
+    <div class="row justify-content-between">
+
+      <div
+        class="col-12 col-md-2"
+        *ngFor="let item of features"
+      >
+        <div
+          class="feature-item d-flex align-items-center justify-content-center"
+        >
+          <!-- Icon -->
+          <div class="icon-circle me-2">
+            <i class="fa" [ngClass]="item.icon"></i>
+          </div>
+
+          <!-- Text -->
+          <span class="feature-text">
+            {{ item.title }}
+          </span>
+        </div>
+      </div>
+
+    </div>
+ 
+</section>
+
+<div class="container py-5">
+  <div class="row">
+
+    <!-- LEFT: Title -->
+    <div class="col-12 col-md-3">
+      <h6 class="fw-bold text-uppercase mb-3 mb-md-0 cc_fnt_sive">
+        {{ overview.title }}
+      </h6>
+    </div>
+
+    <!-- RIGHT: Description -->
+    <div class="col-12 col-md-9">
+      <p class="text-secondary lh-lg mb-0 cc_fnt_18">
+        {{ overview.description }}
+      </p>
+       <p class="text-secondary mt-3 lh-lg mb-0 cc_fnt_18">
+        {{ overview.description2 }}
+      </p>
+      
+    </div>
+
+  </div>
+</div>
+
+<div class="container py-5">
+  <h2 class="text-center fw-bold mb-5">Capabilities</h2>
+
+  <div class="row g-4 justify-content-center">
+    <div class="col-lg-4 col-md-6"
+         *ngFor="let item of capabilities">
+
+      <div class="cap-card h-100">
+        <div class="cap-img">
+          <img [src]="item.img" alt="" />
+          <span class="cap-icon">
+            <!-- <i class="fa fa-cog"></i> -->
+          </span>
+        </div>
+
+        <div class="cap-body">
+          <h6>{{ item.title }}</h6>
+          <p>{{ item.desc }}</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid p-0 mb-2">
+  <div
+    class="estimate-banner estimate-banner-2 d-flex align-items-center flex-wrap"
+  >
+    <!-- Left text -->
+    <h5 class="text-white mb-0 fw-semibold">
+      Estimate Your Private Cloud 
+    </h5>
+
+    <!-- Right buttons -->
+    <div class="d-flex gap-3">
+      <button class="btn btn-light px-4 fw-medium btn-slide-ltr btn-dark">
+        Configure &amp; Estimate <i class="fa fa-arrow-right ms-1"></i>
+      </button>
+
+    
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid py-5 business-bg mt-5">
+  <div class="container">
+
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold mb-2">{{ heading }}</h2>
+    </div>
+
+    <div class="row g-4">
+      <div
+        class="col-12 col-md-6 col-lg-3"
+        *ngFor="let card of cards; let i = index"
+        
+      >
+        <div class="card custom-card border-0 rounded-4 shadow h-100" style="border-radius: 21px !important;">
+
+          <!-- IMAGE (hide when expanded) -->
+          <div class="p-3" *ngIf="!card.open"  data-aos="zoom-in"
+         data-aos-duration="800">
+            <img
+              [src]="card.image" 
+              class="img-fluid rounded-4 w-100 cc_brd_r1"
+              alt=""
+            />
+          </div>
+
+          <!-- CONTENT -->
+          <div class="card-body pt-2 px-3 d-flex flex-column">
+
+            <h6 class="fw-bold text-dark mb-2">
+              {{ card.title }}
+            </h6>
+
+            <!-- short text -->
+            <p class="text-muted small" *ngIf="!card.open">
+              {{ card.shortDesc }}
+            </p>
+
+            <!-- full text -->
+            <p class="text-muted small flex-grow-1" *ngIf="card.open" data-aos="fade-up"
+   data-aos-duration="1200"
+   data-aos-easing="ease-out-cubic">
+              {{ card.fullDesc }}
+            </p>
+
+            <!-- toggle -->
+            <a class="toggle-link mt-auto" (click)="toggleCard(i)" style="display: none;">
+              {{ card.open ? 'Show Less' : 'Show More' }}
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+ <div class="arch-title mt-5">Platform & Access Management </div>
+<div class="arch-card cc_cc">
+
+  <!-- Header -->
+  <div class="arch-header">
+  
+
+    <ul class="nav nav-tabs arch-tabs" role="tablist">
+      <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#compute">
+          Management Console
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#storage">
+          Connectivity & Access
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#network">
+          Security & Compliance
+        </button>
+      </li>
+     
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <div class="tab-content">
+  
+    <div class="tab-pane fade show active" id="compute">
+      <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Create and manage buckets</li>
+            <li class="mt-2">Generate and rotate access keys</li>
+              <li class="mt-2">View usage and storage metrics</li>
+            <li class="mt-2">Assign permissions and IAM-style policies</li>
+          </ul>
+        </div>
+       
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="storage">
+    <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>Object API Endpoint</li>
+            <li class="mt-2">Management Console</li>
+              <li class="mt-2">Authentication via Access Key & Secret Key</li>
+            <li class="mt-2">Fully encrypted HTTPS communication</li>
+          </ul>
+        </div>
+       
+      </div>
+    </div>
+
+    <div class="tab-pane fade" id="network">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="row">
+        <div class="col-md-6">
+          <ul>
+            <li>AES-256 encryption at rest</li>
+            <li class="mt-2">TLS-encrypted transport</li>
+              <li class="mt-2">Bucket & object-level access controls</li>
+            <li class="mt-2">IAM-style policies & key management</li>
+        
+
+          </ul>
+          </div>
+        
+          <div class="col-md-6 d-flex justify-content-center">
+           <ul>
+           
+        <li class="mt-2">Private network endpoints</li>
+        <li class="mt-2">Continuous platform monitoring</li>
+
+          </ul>
+          </div>
+            </div>
+        </div>
+       
+      </div>
+    </div>
+</div>
+</div>
+
+<section class="hx-wrap">
+  <div class="hx-bg"></div>
+  <div class="hx-glass"></div>
+
+  <div class="container hx-content">
+    <!-- Title -->
+    <div class="row mb-4">
+      <div class="col-lg-8">
+        <h2 class="hx-title">Architecture</h2>
+        <p class="hx-sub mt-3">
+          UBX Object Storage is built on a two-layer, distributed architecture engineered for enterprise resilience. This model ensures strong data isolation, reliability, and predictable performance
+        </p>
+      </div>
+    </div>
+
+    <!-- Feature grid -->
+    <div class="row gx-5">
+
+      <div class="col-md-6">
+        <div class="hx-item">
+          <span class="d-flex align-items-center"><img class='cc_mg' src="/assets/images/small_icon_1.png">   <span> Access Layer</span></span>
+          <div style="margin-left: 47px;">
+          <p class="p-bullet">Secure HTTPS endpoints</p>
+          <p class="p-bullet">Authentication and request routing</p>
+          <p class="p-bullet">Separate interfaces for data and administration</p>
+          </div>
+        </div>
+
+      
+        </div>
+
+         <div class="col-md-6">
+      
+
+        <div class="hx-item">
+         <span class="d-flex align-items-center"><img class='cc_mg' src="/assets/images/small_icon_1.png">   <span> Storage Layer</span></span>
+        
+          <div style="margin-left: 47px;">
+          <p class="p-bullet">Isolated storage environments per customer</p>
+           <p class="p-bullet">Linearly scalable capacity and performance</p>
+            <p class="p-bullet">Fully S3 API compatible</p>
+        </div>
+        </div>
+        </div>
+
+    
+    </div>
+  </div>
+</section>
+
+<!-- <div class="container py-4 mt-5">
+  <div class="model-item" *ngFor="let item of items">
+    <h4 class="model-title">
+      {{ item.title }}
+      <span class="pending">(Pending)</span>
+    </h4>
+
+    <p class="model-desc">
+      {{ item.description }}
+    </p>
+  </div>
+</div> -->
+
+<app-customresuccess></app-customresuccess>
+<app-experiencecomponent></app-experiencecomponent>

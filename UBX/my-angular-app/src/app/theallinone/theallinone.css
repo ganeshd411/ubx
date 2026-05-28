@@ -1,0 +1,365 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0px 99px;
+  background: #001734CC;
+
+}
+.hero {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+ 
+  color: #fff;
+}
+h1 {
+  font-size: 34px;
+  font-weight: 600;
+}
+/* ---- css---- */
+
+.feature-strip {
+  background:linear-gradient(to right, #001734, #001734);
+  padding: 26px 42px;
+}
+
+.feature-item {
+  color: #fff;
+  gap: 8px;
+}
+
+@media (max-width: 576px) {
+
+  .feature-item{
+    display: flex !important;
+    justify-content: flex-start !important;
+    }
+  }
+
+.icon-circle {
+  width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-circle i {
+  color: #fff;
+  font-size: 15px;
+}
+
+.feature-text {
+  font-size: 14px;
+  white-space: nowrap;
+}
+/* ---- css---- */
+
+.cc_fnt_sive{
+    font-size: 28px;
+    margin-top: 6px;
+}
+.cc_fnt_18{
+        font-size: 18px;
+            line-height: 28px !important;
+}
+
+/* --- css ---- */
+.ubx-card {
+  position: relative;
+  height: 360px;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+/* Image */
+.ubx-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text block */
+.ubx-text-block {
+  position: absolute;
+  left: 0;
+  bottom:0px;
+  width: 100%;
+  padding: 18px;
+  color: #fff;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.9),
+    rgba(0, 0, 0, 0.3)
+  );
+
+  /* COLLAPSED STATE (title only) */
+  transform: translateY(calc(100% - 48px));
+
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* OPEN by default */
+.ubx-card.open .ubx-text-block {
+  transform: translateY(0);
+}
+
+/* Hover still works if you want */
+.ubx-card:hover .ubx-text-block {
+  transform: translateY(0);
+}
+
+/* Text styles */
+.ubx-text-block h5 {
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.ubx-text-block p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease, opacity 0.4s ease;
+}
+
+.ubx-card:hover .ubx-text-block p,
+.ubx-card.open .ubx-text-block p {
+  max-height: 120px; /* enough for multiple lines */
+  opacity: 1;
+}
+.estimate-banner-2 {
+
+  background-image: url('/assets/images/img_bac_private_1.jpg');
+  
+      min-height: 155px !important;
+     margin-top: 42px;
+    justify-content: center;
+background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+        gap: 111px;
+}
+
+.hardware-bg-section {
+  min-height: 420px;
+  padding: 45px 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 18, 45, 0.95) 0%,
+      rgba(3, 18, 45, 0.85) 45%,
+      rgba(3, 18, 45, 0.4) 100%
+    ),
+    url("/assets/images/hardware-bg.png");
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+.hardware-list li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 10px;
+}
+
+.hardware-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #0d6efd;
+  font-size: 18px;
+}
+.head_css{
+   text-align: left;
+    font-weight: 700;
+    font-size: 24px;
+    color: #ffffff;
+   
+}
+ /* css ----- */
+/* css --- */
+.model-item {
+  margin-bottom: 28px;
+}
+
+.model-title {
+      font-weight: 600;
+    color: #000000;
+    margin-bottom: 6px;
+    font-size: 40px;
+}
+
+.pending {
+    font-weight: 500;
+    color: #000000;
+}
+
+.model-desc {
+    font-size: 20px;
+    color: #00000099;
+    line-height: 1.6;
+    max-width: 900px;
+}
+.estimate-banner-4 {
+    padding: 22px 160px;
+    background-image: url(/assets/images/img_bac_private_1.jpg);
+min-height: 155px;
+    margin-top: 42px;
+    justify-content: space-around;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+/* css new */
+/* TOGGLE */
+.layer-toggle {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 18px 8px 6px;
+  border-radius: 30px;
+  border: 1px solid #cfe1ff;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.layer-toggle:hover {
+  border-color: #0d6efd;
+}
+
+.layer-toggle.active {
+  background: #f4f8ff;
+  border-color: #0d6efd;
+}
+
+/* BLUE LINE (ONLY TOGGLE HEIGHT) */
+.active-line {
+  position: absolute;
+
+}
+
+/* NUMBER */
+.layer-number {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* TITLE */
+.layer-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* PLUS / MINUS */
+.plus-icon {
+ font-weight: 600;
+    font-size: 20px;
+    height: 30px;
+   padding: 0px 8.5px;
+    width: 30px;
+    border-radius: 50%;
+    color: #0d6efd;
+    border: 1px solid #0d6efd;
+
+}
+
+/* EXPANDED CONTENT */
+.layer-expand {
+   
+  padding: 17px 22px;
+    margin-left:24px;
+     transform: translateY(-6px);
+  transition: all 0.35s ease;
+    
+}
+
+
+.layer-expand ul {
+  padding-left:47px;
+}
+
+.layer-expand li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* ANIMATION */
+@keyframes expandFade {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cc_card{
+background: #ffffff;
+    min-width: 124%;
+    min-height: 137px;
+    position: relative;
+    padding: 24px;
+    color: #000000;
+    border-radius: 22px;
+    z-index: 1;
+}
+.z-index_minus img {
+  width: 100%;
+  height: 635px;              /* desktop height */
+  object-fit: cover;          /* key part */
+  object-position: center;
+  border-radius: 16px;
+}
+.card img {
+  height: 150px;
+  object-fit: cover;
+}
+.business-bg {
+    background: radial-gradient(circle at top, rgba(36, 48, 66, 0.9) 0%, rgb(20 26 35 / 25%) 40%, rgb(11 15 20 / 0%) 80%), url(/assets/images/business-bg.jpg);
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+.cc_toggles{
+  display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+.cc_back_clr{
+     background: #001734;
+    color: white;
+    padding: 60px 0px;
+}
+.ml-2{
+  margin-left: 14px;
+}
